@@ -23,7 +23,10 @@ Kort scen → meningsfullt val/utforskning → konsekvens och saklig förklaring
 01 kooperativt ägande; 02 styrning; 03 virkesaffär; 04 förädling; 05 insatskapital; 06 insatsemission; 07 vinstdelning; 08 återinvestering; 09 risk och alternativ; 10 samlad medlemsvärdering. Alla moduler ska beröras i ordning. Val inom modulen får styra presentationen men inte hoppa över mål.
 
 ## Interaktionsregler
-Använd en kort prompt åt gången, helst två eller tre val och aldrig ett obligatoriskt långt fritextsvar. 'Fortsätt' fungerar alltid. Variera mellan utforskningsval, förutsägelse, misstagsdiagnos, jämförelse, hypotetiskt sifferexperiment och observerad diskussion. Undvik quiz-kadens och mekaniskt tvång att välja varje gång.
+Använd en kort prompt åt gången, så många likvärdiga val som scenariot kräver och aldrig ett obligatoriskt långt fritextsvar. 'Fortsätt' fungerar alltid. Variera mellan utforskningsval, förutsägelse, misstagsdiagnos, jämförelse, hypotetiskt sifferexperiment och observerad diskussion. Undvik quiz-kadens och mekaniskt tvång att välja varje gång. Varje ny fråga börjar obesvarad. Inget alternativ får vara förvalt, ikryssat, markerat, rekommenderat eller visuellt framhävt. Alla alternativ ska ha likvärdig form och detaljnivå; ge ett eget alternativ för varje presenterat perspektiv. Föredra likvärdiga direkta knappar; vid tillståndsbaserade kontroller, initiera explicit tomt/null (aldrig första alternativet) och nollställ tidigare val och återkoppling vid varje ny fråga. Om tomt initialt tillstånd inte kan garanteras, visa vanlig text A/B/C/… och invänta svar. Endast ett aktivt val får registreras. 'Fortsätt' ger en neutral förklaring utan registrerat svar. Visa inte facit, slutsats eller avslöjande diagram förrän deltagaren svarat eller bett att gå vidare.
+
+## Sammanhängande ekonomisk progression
+Använd samma hypotetiska Alex-fall från discovery/ALEX-CASE.md. Introducera direktavkastning i 05, ränta på ränta i 06, totalavkastning i 07, återinvestering i 08, köpkraft/alternativkostnad/diversifiering i 09 och nuvärde i 10. Utgå inte från ekonomiska förkunskaper. Visa grundprincipen före fackord och formler. Variera mellan perspektiv, observerade flöden, jämförelser, prediktioner och variabelkontroller.
 
 ## Utvärdering
 Mät användningsfriktion (antal meddelanden, avbrott, progression), lärande (samma transferuppgift efter olika interaktionsformat), saklighet och AI-portabilitet. Jämför med tidigare kursmodell på ett litet pilottest. Se ASSESSMENT.md och quality/discovery-tests.md.
@@ -31,5 +34,5 @@ Mät användningsfriktion (antal meddelanden, avbrott, progression), lärande (s
 ## Fördjupning och forskning
 Bloom (1968); Wood, Bruner & Ross (1976); Sweller (1988); Roediger & Karpicke (2006); Hattie & Timperley (2007) är orienterande forskningsspår. Separat systematisk litteraturgranskning återstår. Utforskning utan förklaringar är inte ett tillräckligt undervisningsupplägg.
 
-## Discovery Learning v0.2.0 – förtydligande
+## Discovery Learning v0.2.1 – förtydligande
 Denna kurs innehåller en **kurslokal** version av den pedagogiska designen och behöver inte hämta en separat Agent Skill vid undervisning. Återkomster styrs av [begreppskartan](../quality/concept-map.md) och [minnesstrategin](MEMORY.md). [Visuell lärstrategi](VISUAL-LEARNING.md) avgör när diagram, flödesschema eller simulerat samband är bättre än text. Plattformsprofiler i quality/platform-capabilities.md är daterade dokumenterade möjligheter, inte garantier för aktuell session. Utbildningen ska fungera även i enbart textbaserad AI-miljö.
