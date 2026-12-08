@@ -3,7 +3,7 @@ status: draft
 prepared_at: 2026-11-05
 
 ## Syfte
-Denna matris knyter ihop samtliga tio moduler och de 21 ursprungliga frågorna och fem nya fördjupningsfrågor. Den beskriver vad som ska bedömas, inte att frågorna eller Södra-specifika påståenden är faktaverifierade. Varje mål har ett stabilt ID.
+Denna matris knyter ihop samtliga tio moduler och de 16 ursprungliga frågorna och fem fördjupningsfrågor, samt sex nya ekonomiska lärandemål och tillhörande discovery-kontroller. Den beskriver vad som ska bedömas, inte att frågorna eller Södra-specifika påståenden är faktaverifierade. Varje mål har ett stabilt ID.
 
 | Modul | Mål-ID | Observerbart lärandemål | Frågor | Bedömning: måste visa |
 |---|---|---|---|---|
@@ -29,6 +29,16 @@ Denna matris knyter ihop samtliga tio moduler och de 21 ursprungliga frågorna o
 | 10 | VARD-L03 | Beräkna nuvärde och känslighet i flerårsjämförelse | VARD-Q003 | Diskontering, brytpunkt och osäkerhet | 
 | 10 | VARD-L01 | Skilja kontantflöde från kapitalförändring | VARD-Q001 | Rätt belopp i respektive kategori, utan dubbelräkning |
 | 10 | VARD-L02 | Motivera långsiktigt medlemsvärde i olika scenarier | VARD-Q002 | Motiverat, villkorat ställningstagande |
+
+## Kompletterande mål för ekonomisk grundförståelse
+| Modul | Mål-ID | Observerbart lärandemål | Aktivitet | Evidens |
+|---|---|---|---|---|
+| 05 | KAP-L03 | Skilja egen insättning från avkastning och beräkna direktavkastning | discovery/05 | Kapitalbas, kontant utdelning och insättning hålls isär |
+| 06 | EMI-L03 | Förklara ränta på ränta och när den uteblir | discovery/06 | Jämför återinvesterad och uttagen avkastning efter två år |
+| 07 | VIN-L03 | Skilja direktavkastning från totalavkastning | discovery/07 | Kontant utdelning, kapitalvärde och egna insättningar skiljs; leveransutdelning separat |
+| 08 | INV-L03 | Skilja företagets återinvestering från den egna kapitaltillväxten | discovery/08 | Ingen automatisk individuell kapitaltilldelning |
+| 09 | RISK-L04 | Förklara alternativkostnad, inflation och diversifiering | discovery/09 | Jämför köpkraft och riskkoncentration utan garantier |
+| 10 | VARD-L04 | Jämföra likvärdiga kapitalalternativ över tid | discovery/10 | Separata kontantflöden, slutvärden, risk, alternativ och villkor |
 
 ## Täckningsstatus
 De fem tidigare identifierade luckorna har nu var sin **draft**-uppgift i [fördjupningsövningarna](../exercises/05-fordjupning.md). Frågorna är ännu inte elevtestade eller sakverifierade. VIN-Q001 bygger på daterade faktauppgifter och får inte märkas verified före kontroll mot originalbeslut.
