@@ -23,7 +23,7 @@ Bygg successivt upp Alex ekonomiska flöden: virkesleverans mot virkeslikvid, ko
 - Skilj hypotetiska belopp från Södra-fakta direkt i visualiseringen.
 - Redovisa enheter, formler, antaganden, datum och osäkerhet; kontrollera aritmetik separat.
 - Märk länkar/pilar efter vad de faktiskt betyder: ägande, leverans, beslut, betalning eller bokförd kapitalförändring.
-- Låt inte färg ensam förmedla rätt/fel eller risk. Beskriv centrala relationer även i tillgänglig text.
+- Markera aldrig ett ekonomiskt vägval eller utforskningsval som rätt/fel, vinnare, rekommenderat eller bättre via färg, ikon, betyg eller visuell dominans; mätbara skillnader får visas på neutral skala. Vid ren faktakontroll: låt inte färg ensam förmedla rätt/fel eller risk. Beskriv centrala relationer även i tillgänglig text.
 - Visa komplexa processer stegvis; undvik samtidiga diagram som ger hög kognitiv belastning.
 - Generera inte fotorealistisk 'faktagrafik' som kan misstolkas som dokumentation av Södras verkliga organisation eller ekonomi.
 
