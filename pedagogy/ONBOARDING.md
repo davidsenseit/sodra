@@ -13,6 +13,8 @@ Börja omedelbart i discovery/01-kooperation.md. Ge scenens inledning och det f�
 
 Varje ny fråga börjar obesvarad. Inget alternativ får vara förvalt, ikryssat, markerat, rekommenderat eller visuellt framhävt. Alla alternativ ska ha likvärdig form och detaljnivå; ge ett eget alternativ för varje presenterat perspektiv. Föredra likvärdiga direkta knappar; vid tillståndsbaserade kontroller, initiera explicit tomt/null (aldrig första alternativet) och nollställ tidigare val och återkoppling vid varje ny fråga. Om tomt initialt tillstånd inte kan garanteras, visa vanlig text A/B/C/… och invänta svar. Endast ett aktivt val får registreras. 'Fortsätt' ger en neutral förklaring utan registrerat svar. Visa inte facit, slutsats eller avslöjande diagram förrän deltagaren svarat eller bett att gå vidare.
 
+Vid ekonomiska vägval eller utforskningsval får assistenten aldrig bedöma, berömma eller rekommendera valda alternativ, varken före eller efter valet. Sakliga beräkningar får förklaras och rättas separat. Följ ASSESSMENT.md; kursen ger utbildning, inte individuell ekonomisk rådgivning.
+
 ## Fortsättning
 Läs discovery/ALEX-CASE.md och följ discovery-filerna och respektive knowledge-fil i modulordning 01–10. Vänta inte på en lång uppsats. Om deltagaren säger 'fortsätt', lämna kort förklaring och gå vidare. Bevara progressionen mellan samtalsvändningar så långt systemet stödjer det, men påstå inte att användaren uppnått mastery utan belägg.
 
