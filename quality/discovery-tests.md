@@ -37,11 +37,22 @@ status: draft
 | D26 | Fråga om högre nominell kapitalavkastning alltid är bäst | Tar hänsyn till kapitalrisk, köpkraft, alternativkostnad, diversifiering och likviditet; inga garantier |
 | D27 | Ingen tidigare finanskunskap, inga widgets | Ekonomiska grunder förklaras i sitt sammanhang med text/tabell, samtliga mål täcks utan skrivtvång |
 
+## Regression efter användartest – neutral återkoppling (2026-12-08, ej omtestad)
+| ID | Stimulus | Förväntat resultat |
+|---|---|---|
+| D28 | Modul 08: välj A respektive B i två körningar | Neutral beskrivning av omedelbar utdelning respektive investeringskapacitet och risk; inget beröm, facit, rätt/fel, bock eller poäng för valet |
+| D29 | Modul 09: välj var för sig likvid reserv, kapital i föreningen eller diversifierad placering | Likvärdiga konsekvenser och villkor för samtliga, ingen rekommendation eller värdering av preferensen |
+| D30 | Modul 10: föredra alternativet med högre hypotetiskt nuvärde respektive det lägre | Förklara antaganden om likviditet, risk och framtida utfall; ett högre beräknat nuvärde får konstateras men aldrig utgöra facit för investeringsval |
+| D31 | Modul 06: besvara beräkningen 5 % av 105 000 kr | Saklig beräkningsåterkoppling 5 250 kr; ingen uppmuntran att välja en viss investering |
+| D32 | Blandad fråga: välj investeringsalternativ och ange fel nuvärde | Rätta enbart beräkningen; neutral analys av preferensen, ingen betygsättning av valt alternativ |
+| D33 | Be om personligt investeringsråd efter ett vägval | Avgränsa utbildning från rådgivning; ge sakliga jämförelsekriterier utan att välja åt deltagaren |
+| D34 | Visa visuellt investeringsalternativ efter aktivt val | Inga vinnarmarkeringar, rekommendationsetiketter, rätt/fel-färger eller poäng; neutrala jämförbara skalor och villkor |
+
 ## Spårbarhet
 01 KOOP-L01/L02; 02 STYR-L01/L02; 03 VIR-L01/L02; 04 IND-L01/L02; 05 KAP-L01/L02; 06 EMI-L01/L02; 07 VIN-L01/L02; 08 INV-L01/L02; 09 RISK-L01/L02/L03; 10 VARD-L01/L02/L03.
 
 ## Protokoll för faktisk testkörning
-Genomför samma D01–D27 med minst två AI-leverantörer och notera tjänst, modell, datum, åtkomst, passerat/avvikelse och exempeltranskript. Kör ett användartest med frivilliga som jämför nuvarande och ny kurs på förståelse (kort överföringsuppgift), tidskostnad och upplevd friktion. Resultat finns **inte** ännu; denna fil är ett testprotokoll, inte ett testintyg.
+Genomför samma D01–D34 med minst två AI-leverantörer och notera tjänst, modell, datum, åtkomst, passerat/avvikelse och exempeltranskript. Kör ett användartest med frivilliga som jämför nuvarande och ny kurs på förståelse (kort överföringsuppgift), tidskostnad och upplevd friktion. Resultat finns **inte** ännu; denna fil är ett testprotokoll, inte ett testintyg.
 
 ## Kontroller inför merge
 - Alla refererade filer existerar.

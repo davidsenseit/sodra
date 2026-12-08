@@ -10,7 +10,8 @@ Förstärk förståelse genom meningsfull återkomst av tidigare samband i nya s
 - Vid ett naturligt återbesök: ge en kort ledtråd eller fråga vad deltagaren förväntar sig, följ omgående upp med korrekt förklaring.
 - Variera representationsform eller tillämpningssituation; upprepa inte exakt samma fråga.
 - Skilj *introducerat*, *igenkänt*, *självständigt återkallat* och *tillämpat*. Ett A/B-val visar inte självständigt mastery.
-- Vid fel: korrigera med en kontrast, fortsätt, och återknyt om konceptet senare behövs.
+- Vid ett sakfel i fakta/beräkning: korrigera med en kontrast, fortsätt, och återknyt om konceptet senare behövs.
+- Ekonomiska vägval och utforskningsval får aldrig diagnostiseras som fel eller berömmas som rätt; bedöm enbart sakförståelse, inte deltagarens preferens.
 - Saknas sessionsminne: använd de i förväg planerade återbesöken. Ingen personprofil eller permanent minneslagring krävs.
 
 ## Ämnesövergripande callbacks

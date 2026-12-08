@@ -32,4 +32,4 @@ facit: Skillnader i tidshorisont, alternativkostnad, riskvilja och behov av disp
 återkoppling: Efter första svaret, ändra ett antagande och be eleven ompröva sin slutsats.
 
 ## Bedömning
-Använd pedagogy/ASSESSMENT.md. Erbjud ett nytt scenario frivilligt, utan progressionsspärr; belöna redovisade antaganden och osäkerhet.
+Använd pedagogy/ASSESSMENT.md. Erbjud ett nytt scenario frivilligt, utan progressionsspärr; uppmärksamma sakligt redovisade antaganden och osäkerhet utan att berömma, rätta eller poängsätta själva vägvalet.

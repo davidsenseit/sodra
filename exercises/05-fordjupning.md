@@ -2,7 +2,7 @@
 status: draft
 prepared_at: 2026-11-05
 
-Samtliga exempel är hypotetiska och ska inte tolkas som Södras faktiska villkor, priser eller utfall. Följ nivå 0–3 i [bedömningsmodellen](../pedagogy/ASSESSMENT.md). Ställ en fråga åt gången; visa inte facit innan eleven försökt.
+Samtliga exempel är hypotetiska och ska inte tolkas som Södras faktiska villkor, priser eller utfall. Följ nivå 0–3 i [bedömningsmodellen](../pedagogy/ASSESSMENT.md). Ställ en fråga åt gången; visa inte sakfacit före svar eller fortsatt förklaring. Ekonomiska vägval har aldrig facit. Bedöm fakta, beräkningar och uttalade antaganden, aldrig vilket alternativ deltagaren väljer.
 
 ## KOOP-Q002 – Gemensam förädling och dess risk
 mål: KOOP-L02

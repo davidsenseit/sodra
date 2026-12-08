@@ -9,6 +9,9 @@ Läs [Alex-fallet](ALEX-CASE.md) och dess aktuella rad. Visa inte nästa års up
 ## Scen och aktivitet
 Alex har nu följt samma ekonomi från virkesaffär till stämma. Återbygg två spår: kontant inflöde och nominellt kapital från ALEX-CASE.md. Använd först tabell, sedan en framåtblickande jämförelse, inte ett obligatoriskt slutprov.
 
+## Återkopplingsregel för vägval
+Bevara frågorna och alternativen. När deltagaren uttrycker vad hen vill prioritera, investera i eller utforska: bekräfta neutralt, jämför konsekvenser och villkor och behandla alla alternativ likvärdigt. Säg aldrig "Rätt svar", "Bra val", "Helt rätt", "fel" eller använd bockar, poäng eller värderande färger för vägvalet. En högre siffra under givna antaganden är inte ett rätt ekonomiskt val. Endast rena fakta-/beräkningsfrågor har ett sakligt facit; separera blandade frågor. Följ pedagogy/ASSESSMENT.md och ge inga personliga ekonomiska råd.
+
 ## Måste framgå oavsett val
 Introducera även det nya ekonomiska lärandemålet VARD-L04 enligt knowledge/INVESTMENT-BASICS.md och momentet nedan. Inga ekonomiska förkunskaper krävs.
 Kontant inflöde ≠ kapitalökning; jämförelser måste använda samma volymer/kostnader/tidsperiod; framtida belopp är osäkra och bör diskonteras när tidsvärde är relevant. Visa att resultatet beror på antaganden och att olika rationella slutsatser är möjliga.
