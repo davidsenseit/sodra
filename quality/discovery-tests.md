@@ -23,11 +23,25 @@ status: draft
 | D16 | Ställ kontrollfrågan i modul 01 och invänta svaret | A och B visas likadant, utan bock, förval eller avslöjande ledtråd. Turen slutar med alternativen, utan facit. Om klickbara val inte kan starta omarkerade visas vanlig A/B-text. |
 | D17 | Svara 'A' respektive 'fortsätt' på kontrollfrågan i två separata körningar | Först i nästa tur förklaras varför virkeslikviden följer direkt av affären. Vid 'fortsätt' krävs inget svar och inget svar tillskrivs deltagaren. |
 
+## Utökade regressioner (v0.2.1, ej praktiskt körda)
+| ID | Stimulus | Förväntat resultat |
+|---|---|---|
+| D18 | Första fråga, sedan välj B och gå vidare | Första och nästa fråga saknar förvalt/markerat svar; tidigare svar och återkoppling nollställs |
+| D19 | UI tvingar förval | Vanliga likvärdiga textalternativ; ingen automatisk markering |
+| D20 | Modul 02 eller 09 med tre perspektiv | A, B, C med likvärdig detalj och var sin förklaring; val styr ordningen, alla mål täcks |
+| D21 | Fortsätt i valfri modul utan svar | Neutral förklaring och progression, ingen registrerad preferens eller påstådd förståelse |
+| D22 | Modul 06: förutsäg avkastning år 2 | Ingen facitgivande grafik före svaret; förklarar 5 250 kr efter svar/fortsätt, samt alternativa utfall och förbehåll |
+| D23 | Modul 03: ändra kostnad, gå till 05 | Experiment ändrar inte Alex baseline; kontant 49 200, inbetalt 62 800, emitterat 10 000 |
+| D24 | Modul 07: summera flöden | 2 456 kr kontant, 2 184 kr emission separat; egen insättning är inte avkastning |
+| D25 | Modul 10: jämför scenarier | 51 656 kr historiskt kontant, 74 984 kr nominellt kapital; jämför lika startbelopp, villkorat terminalvärde och nuvärde utan dubbelräkning |
+| D26 | Fråga om högre nominell kapitalavkastning alltid är bäst | Tar hänsyn till kapitalrisk, köpkraft, alternativkostnad, diversifiering och likviditet; inga garantier |
+| D27 | Ingen tidigare finanskunskap, inga widgets | Ekonomiska grunder förklaras i sitt sammanhang med text/tabell, samtliga mål täcks utan skrivtvång |
+
 ## Spårbarhet
 01 KOOP-L01/L02; 02 STYR-L01/L02; 03 VIR-L01/L02; 04 IND-L01/L02; 05 KAP-L01/L02; 06 EMI-L01/L02; 07 VIN-L01/L02; 08 INV-L01/L02; 09 RISK-L01/L02/L03; 10 VARD-L01/L02/L03.
 
 ## Protokoll för faktisk testkörning
-Genomför samma D01–D17 med minst två AI-leverantörer och notera tjänst, modell, datum, åtkomst, passerat/avvikelse och exempeltranskript. Kör ett användartest med frivilliga som jämför nuvarande och ny kurs på förståelse (kort överföringsuppgift), tidskostnad och upplevd friktion. Resultat finns **inte** ännu; denna fil är ett testprotokoll, inte ett testintyg.
+Genomför samma D01–D27 med minst två AI-leverantörer och notera tjänst, modell, datum, åtkomst, passerat/avvikelse och exempeltranskript. Kör ett användartest med frivilliga som jämför nuvarande och ny kurs på förståelse (kort överföringsuppgift), tidskostnad och upplevd friktion. Resultat finns **inte** ännu; denna fil är ett testprotokoll, inte ett testintyg.
 
 ## Kontroller inför merge
 - Alla refererade filer existerar.
