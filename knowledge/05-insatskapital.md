@@ -7,6 +7,8 @@ source_checked_at: 2026-11-05
 ## Lärandemål
 Förklara inbetalt respektive emitterat insatskapital, skilja kapital från likvida medel och identifiera kapitalbindning och återbetalningsrisk.
 
+Skilj egen insättning från avkastning och förklara direktavkastning som kontant kapitalutdelning relativt en definierad kapitalbas. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## Förklaring
 Som medlem i Södra deltar skogsägaren med insatskapital. **Inbetalt insatskapital** byggs normalt upp genom avdrag i virkesaffärer och kan omfatta överinsatser. **Emitterat insatskapital** uppstår när föreningen genom insatsemission för över del av gemensamt kapital till medlemmarnas individuella insatskonton. Det är inte samma sak som kontanter på bankkonto.
 
