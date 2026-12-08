@@ -7,6 +7,8 @@ prepared_at: 2026-11-05
 ## Lärandemål
 Eleven kan konstruera en transparent jämförelse över flera år, skilja kontanta flöden från förändring i bundet kapital, ange osäkerheter och motivera ett eget ställningstagande.
 
+Jämför samma fria startkapital och tidshorisont, kontantflöden, realiserbart slutvärde, köpkraft och risk; ingen individuell rekommendation. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## En samlad modell
 Medlemsvärde kan inte reduceras till en utdelningsprocent. En relevant analys skiljer:
 1. Netto från virkesaffärer och tjänster.

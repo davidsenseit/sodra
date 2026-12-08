@@ -33,3 +33,9 @@ Varje modul har mål, sakunderlag, discovery-aktivitet, vardaglig alternativ-int
 - [x] Dokumentera plattformskapabiliteter som daterade dokumentationsuppgifter (ej funktionstest)
 - [ ] Prova grafiska och textbaserade moment i ChatGPT och Claude
 - [ ] Testa återkallning/överföring och upplevd friktion med deltagare
+
+## Discovery Learning v0.2.1 – ekonomisk upptäcktsresa
+- [x] Gemensamt hypotetiskt Alex-fall, varierade interaktioner och ekonomiska grundbegrepp i modulerna 05–10 (förslag i PR)
+- [x] Neutral initial svarstatus och nollställning mellan frågor; kompletterade acceptanstester (testdesign)
+- [ ] Kör praktiska testfall i separata ChatGPT-/Claude-sessioner och med deltagare
+- [ ] Slutför oberoende sakgranskning; behåll draft tills dess

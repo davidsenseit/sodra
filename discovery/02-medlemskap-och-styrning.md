@@ -4,23 +4,34 @@ module: 02
 learning_objectives: STYR-L01, STYR-L02
 knowledge_file: ../knowledge/02-medlemskap-och-styrning.md
 
-## Scen och första utforskningsval
-Alex undrar: 'Om jag är delägare, vem fattar besluten? Och har en större skogsägare mer att säga till om?' Välj vad du vill reda ut först.
+Läs [Alex-fallet](ALEX-CASE.md) och dess aktuella rad. Visa inte nästa års uppgifter i förväg.
 
-A – Hur påverkar en medlem beslut?
-B – Ger mer insatskapital fler röster?
+## Scen och aktivitet
+Alex möter tre fiktiva medlemmar vid ett lokalt årsmöte. En undrar hur representanter väljs, en hur stor kapitalinsats påverkar rösten, och en hur inflytande fungerar när medlemmar är oense. Vem vill du lyssna på först?
+
+A – Hur väljs representanter?
+B – Hur påverkar kapitalinsatsen rösträtten?
+C – Hur hanteras olika medlemmars intressen?
 
 ## Om A väljs
-Medlemmar deltar i den lokala medlemsdemokratin och utser representanter. Föreningsstämman består av valda fullmäktige; det är inte alla medlemmar som röstar direkt där.
+Förklara lokal medlemsdemokrati, valda fullmäktige och stämma.
 
 ## Om B väljs
-Insatskapital och medlemsrösträtt är skilda saker. En större kapitalinsats ger inte automatiskt fler medlemsröster; ekonomiska utfall kan däremot skilja sig med kapital och leveranser.
+Skilj ekonomiskt utfall från demokratisk rösträtt.
+
+## Om C väljs
+Representativ demokrati gör beslut möjliga i en stor förening men innebär avstånd till beslut och avvägningar mellan intressen. Förklara därefter övriga två perspektiv.
 
 ## Måste framgå oavsett val
 Skillnad mellan lokal medlemsröst och fullmäktiges röst på stämman; medlemsinflytande är representativt; större insatskapital innebär inte automatiskt större demokratisk röstmakt. Medlemsdemokrati har möjligheter men också avstånd mellan medlem och beslut.
 
 ## Lågtröskel-interaktion eller experiment
-Låt två fiktiva medlemmar med olika kapital resonera: 'Den med högst insatskapital får fler röster på stämman.' Fråga valfritt 'A stämmer / B behöver rättas'. Förklara B: fel dels om kopplingen till kapital, dels om vilka som röstar på stämman.
+Fråga om påståendet att större kapital automatiskt ger fler röster på stämman stämmer:
+
+A – Påståendet stämmer
+B – Påståendet behöver rättas
+
+**Återkoppling i nästa tur:** B; skilj lokal medlemsröst från fullmäktiges rösträtt, och kapitalstorlek från röststyrka.
 
 ## Missförstånd att fånga i återkoppling
 Att alla medlemmar personligen röstar på föreningsstämman; att ekonomiskt ägande och röststyrka alltid är proportionella.
@@ -34,7 +45,7 @@ Förklara representantkedjan och skillnaden mellan demokratiskt inflytande och e
 ## Genomförandeprincip
 Ge bara en scen eller en fråga åt gången. Förklara i korta turer och koppla alltid tillbaka till fackbegreppen. Ett val ändrar vad som förklaras först, inte modulens mål. Ingen obligatorisk fritext eller stoppad progression. Fiktiva personer, belopp och fall är pedagogiska exempel, inte faktiska villkor. Kontrollera faktiska Södra-regler mot knowledge-filen och behåll status draft.
 
-## Discovery Learning v0.2 – naturligt minnesåterbesök
+## Discovery Learning v0.2.1 – naturligt minnesåterbesök
 Återknyt till 01: Alex är delägare men det säger ännu inte vem som fattar beslut. Fråga valfritt vilken rättighet som nu undersöks – demokratisk eller ekonomisk.
 
 ## Visuell läravsikt och saklig kontroll
@@ -43,4 +54,4 @@ En representantkedja: medlem → lokal medlemsdemokrati → valda fullmäktige �
 ## Tillgänglig textfallback
 Räkna upp leden i ordning och förklara skillnaden mellan deltagande lokalt och fullmäktiges omröstning. Inga aktuella antal behövs.
 
-**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; A/B/fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.
+**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; neutrala textval och fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.

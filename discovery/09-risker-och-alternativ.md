@@ -1,32 +1,44 @@
 # Risker och alternativ – jämför utan facit
 status: draft
 module: 09
-learning_objectives: RISK-L01, RISK-L02, RISK-L03
+learning_objectives: RISK-L01, RISK-L02, RISK-L03, RISK-L04
 knowledge_file: ../knowledge/09-risker-och-alternativ.md
 
-## Scen och första utforskningsval
-Alex överväger att sälja virket via olika köpare och funderar över sitt medlemskap. Ingen lösning är automatiskt bäst. Vad vill du undersöka först?
+Läs [Alex-fallet](ALEX-CASE.md) och dess aktuella rad. Visa inte nästa års uppgifter i förväg.
 
-A – Vilka risker behöver jämföras?
-B – Hur jämför man erbjudanden på ett rättvist sätt?
+## Scen och aktivitet
+Alex överväger vad som ska göras med 10 000 kr av tillgängliga medel. Tre tänkta perspektiv: likvid reserv, kapital i föreningen om villkoren tillåter, eller en diversifierad placering. Vad vill du undersöka först?
+
+A – Tillgänglighet och likviditetsbehov
+B – Möjlig avkastning och kapitalbindning
+C – Riskspridning och alternativkostnad
 
 ## Om A väljs
-Marknadsrisk, industririsk, finansiell risk, kapitalbindning, styrningsrisk och skogliga risker är skilda kategorier. Vissa gäller föreningen, andra skogsägaren oavsett köpare.
+Förklara vad en likvid reserv kan innebära och vilken alternativkostnad den har.
 
 ## Om B väljs
-Jämför samma volym, verklig nettolikvid, kostnader, tjänster, betalningstidpunkt, rättigheter och risk. Eventuell framtida medlemsnytta måste hållas separat och osäker, inte läggas på som garanterade kronor.
+Förklara villkor, osäkra framtida utdelningar och risk för lägre realiserbart värde.
+
+## Om C väljs
+Förklara alternativkostnad och diversifiering: skogsfastighet och skogsindustri kan dela riskexponering; spridning kan minska koncentration, inte eliminera all risk.
 
 ## Måste framgå oavsett val
+Introducera även det nya ekonomiska lärandemålet RISK-L04 enligt knowledge/INVESTMENT-BASICS.md och momentet nedan. Inga ekonomiska förkunskaper krävs.
 Minst fyra riskkategorier med konsekvenser; medlemskap är inte identiskt med en viss virkesaffär; högst pris i annonsen är inte självklart bäst; alternativen ska behandlas rättvist med samma avgränsningar.
 
 ## Lågtröskel-interaktion eller experiment
-Hypotetiskt per jämförbar enhet: A ger 500 kr netto nu; B ger 490 kr netto nu och osäker framtida medlemsnytta. Fråga 'Kan vi avgöra att B är bättre utan fler antaganden? A ja / B nej'. Förklara B och nämn tid, risk, villkor och möjliga övriga nyttor.
+Visa köpkraft: vid 2 % hypotetisk inflation behövs 10 200 kr om ett år för samma köpkraft som 10 000 kr idag. Fråga valfritt om 10 500 kr nominellt motsvarar en real ökning på 500 kr.
+
+A – Ja
+B – Nej
+
+**Återkoppling i nästa tur:** B; 10 500/1,02 ≈ 10 294 kr i dagens pengar. Visa också att högre nominellt saldo inte garanterar högre realvärde. Jämför virkesnetto separat från framtida medlemsnytta: 500 kr/enhet nu jämfört med 490 kr + osäker nytta.
 
 ## Missförstånd att fånga i återkoppling
 Att framtida medlemsnytta kan räknas som säker; att kooperation saknar industririsk; att nominellt pris ensamt avgör.
 
 ## Om deltagaren skriver 'fortsätt', 'vet inte' eller inte vill välja
-Låt Alex höra ett kort samtal mellan två skogsägare med olika preferenser och förklara varför båda kan resonera rimligt utifrån sina villkor.
+Ge kärnförklaringen, visa det genomarbetade ekonomiska exemplet och dess villkor utan att registrera ett val. Täck alla obligatoriska mål och gå vidare.
 
 ## Övergång
 10 – Nu väger Alex samman hela medlemsvärdet.
@@ -34,13 +46,13 @@ Låt Alex höra ett kort samtal mellan två skogsägare med olika preferenser oc
 ## Genomförandeprincip
 Ge bara en scen eller en fråga åt gången. Förklara i korta turer och koppla alltid tillbaka till fackbegreppen. Ett val ändrar vad som förklaras först, inte modulens mål. Ingen obligatorisk fritext eller stoppad progression. Fiktiva personer, belopp och fall är pedagogiska exempel, inte faktiska villkor. Kontrollera faktiska Södra-regler mot knowledge-filen och behåll status draft.
 
-## Discovery Learning v0.2 – naturligt minnesåterbesök
+## Discovery Learning v0.2.1 – naturligt minnesåterbesök
 Återknyt till 03 netto, 04 industririsk och 05 kapitalbindning. Låt två skogsägare jämföra ett omedelbart netto med möjlig men osäker framtida nytta.
 
 ## Visuell läravsikt och saklig kontroll
-Riskmatris: marknad, industri, finansiering, kapitalbindning, styrning, skoglig risk. Alternativ A ger hypotetiskt 500 kr netto/enhet nu, B 490 kr + ej garanterad framtida nytta. Markera osäkerheten tydligt.
+Riskmatris med marknads-, industri-, finansiell, styrnings-, kapitalbindnings- och skoglig risk; samt jämförelse nominellt/realt.
 
 ## Tillgänglig textfallback
-Tvåkolumnstabell med säkra uppgifter, osäkra framtida utfall och villkor. Ingen antagen vinst i B.
+Tre lika utförliga perspektiv samt köpkraftsberäkning i text.
 
-**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; A/B/fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.
+**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; neutrala textval och fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.

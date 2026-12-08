@@ -23,3 +23,5 @@ execution_status: not_run
 
 ## Rapportera faktiskt test
 För varje test: målmodell/klient, datum, exakta indata, utdata, pass/fail, avvikelse och eventuell korrigering. De här fallen är planerade, inte utförda modelltester. En dokumentationsgranskning är inte ett test av rendering i ChatGPT/Claude.
+
+Utökade v0.2.1-regressioner D18–D27 finns i [discovery-tests.md](discovery-tests.md); de är ännu inte praktiskt körda.

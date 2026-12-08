@@ -1,7 +1,7 @@
 # Begreppskarta och planerad återkomst
 status: draft
 updated_at: 2026-11-05
-discovery_learning_version: 0.2.0
+discovery_learning_version: 0.2.1
 
 Denna karta styr **när** begrepp får återkomma. Ett återbesök är en pedagogisk möjlighet och ska inte bli ett obligatoriskt kunskapsprov.
 
@@ -25,5 +25,12 @@ Denna karta styr **när** begrepp får återkomma. Ett återbesök är en pedago
 | INV-L02 investeringsval | INV-L01 | Investering garanterar avkastning | 08 | 09, 10 | Beslutsavvägning |
 | RISK-L01–L03 risk och jämförelse | VIR-L02, IND-L02, KAP-L02 | Osäker framtida nytta är säker | 09 | 10 | Riskmatris |
 | VARD-L01–L03 medlemsvärde | Ovanstående | Kapitalökning dubbelräknas som likvid | 10 | Samlad tillämpning | Kontanter vs kapital över tid |
+
+| KAP-L03 direktavkastning | KAP-L01 | Egen insättning = avkastning | 05 | 07, 10 | Kontanter/kapitalbas |
+| EMI-L03 ränta på ränta | KAP-L03 | All utdelning återinvesteras automatiskt | 06 | 07, 08, 10 | Två tillväxtkurvor |
+| VIN-L03 totalavkastning | EMI-L03 | Nominell kapitalökning = realiserad vinst | 07 | 09, 10 | Uppdelad värdebrygga |
+| INV-L03 återinvestering | IND-L01, EMI-L03 | Industrins investering = medlemmens kapitaltilldelning | 08 | 10 | Två nivåer |
+| RISK-L04 köpkraft och alternativ | KAP-L02, VIN-L03 | Högre nominellt saldo = högre köpkraft | 09 | 10 | Realvärde och riskmatris |
+| VARD-L04 kapitaljämförelse | RISK-L04, VARD-L03 | Dubbelräknat kapital eller olika tidshorisonter | 10 | Samlad tillämpning | Flerårig jämförelse |
 
 De flesta föreslagna relationer är analytiska begreppskopplingar, inte nya Södra-specifika faktapåståenden. Varje återkomst måste kunna motiveras av det aktuella lärandemålet.

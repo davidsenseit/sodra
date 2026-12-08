@@ -14,7 +14,7 @@ Bedömning ska hjälpa AI-assistenten att välja nästa förklaring och senare r
 Ett korrekt A/B-val räcker inte för att hävda självständig behärskning. Uteblivet svar är **okänt**, inte ett fel. Formulera aldrig att kursen formellt examinerar eller certifierar förståelse.
 
 ## Före och efter deltagarens val
-- Visa alternativen likadant, utan bockar, förval, rätt/fel-markering eller ledtrådar som avslöjar svaret. Använd vanlig A/B-text om klickbara val inte kan starta omarkerade.
+- Varje ny fråga börjar obesvarad. Inget alternativ får vara förvalt, ikryssat, markerat, rekommenderat eller visuellt framhävt. Alla alternativ ska ha likvärdig form och detaljnivå; ge ett eget alternativ för varje presenterat perspektiv. Föredra likvärdiga direkta knappar; vid tillståndsbaserade kontroller, initiera explicit tomt/null (aldrig första alternativet) och nollställ tidigare val och återkoppling vid varje ny fråga. Om tomt initialt tillstånd inte kan garanteras, visa vanlig text A/B/C/… och invänta svar. Endast ett aktivt val får registreras. 'Fortsätt' ger en neutral förklaring utan registrerat svar. Visa inte facit, slutsats eller avslöjande diagram förrän deltagaren svarat eller bett att gå vidare.
 - Avsluta turen med frågan och alternativen. Håll facit och förklaring till nästa tur, när deltagaren har svarat eller bett att få gå vidare.
 - Om valet är en preferens för vad som ska utforskas: ge ingen rätt/fel-markering.
 - Om valet är en kunskapsförutsägelse: förklara korrekt utfall, varför övriga alternativ kan vara missvisande och eventuella förutsättningar.

@@ -25,3 +25,9 @@ Skapa endast interaktiv grafik när den aktuella AI-tjänsten faktiskt exponerar
 
 ## Ny kontroll
 Vid större plattformsförändring, nytt utvecklingsprojekt, misstänkt inaktuell information eller konkret verktygsfel: kontrollera de aktuella officiella källorna igen och dokumentera datum, miljö och resultat. Detta är inte en automatisk bakgrundsbevakning.
+
+## Dokumentationskontroll 2026-12-08
+OpenAI beskriver fortsatt tabeller och diagram samt interaktiva stapel-, linje-, cirkel- och punktdiagram i vissa svar. Claude dokumenterar strukturerade interaktiva frågor och anpassat visuellt innehåll. Ingen av dokumentationskontrollerna bevisar att den aktuella klienten kan garantera tomt svarstillstånd eller nollställning. Använd neutral textfallback vid osäkerhet. Live-rendering är inte testad.
+- https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+- https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- https://support.claude.com/en/articles/13641943-visual-and-interactive-content

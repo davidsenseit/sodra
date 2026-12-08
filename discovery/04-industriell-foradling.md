@@ -4,23 +4,21 @@ module: 04
 learning_objectives: IND-L01, IND-L02
 knowledge_file: ../knowledge/04-industriell-foradling.md
 
-## Scen och första utforskningsval
-Alex följer sitt virke vidare från skogen. I en industri omvandlas råvaran till produkter som säljs till andra kunder. Men betyder ett högre försäljningsvärde alltid att det blir vinst?
+Läs [Alex-fallet](ALEX-CASE.md) och dess aktuella rad. Visa inte nästa års uppgifter i förväg.
 
-A – Följ värdekedjan
-B – Undersök industrins kostnader
-
-## Om A väljs
-Skogsråvara transporteras, sorteras och bearbetas till exempelvis träprodukter eller massa. Produkterna ger intäkter när de säljs, men verksamheten har flera kostnader.
-
-## Om B väljs
-Ett hypotetiskt industriföretag säljer för 1 000 000 kr, köper råvara för 500 000 kr och har 450 000 kr i andra kostnader. Förenklat resultat blir +50 000 kr, inte 500 000 kr.
+## Scen och aktivitet
+Alex följer virket från år 1 till en tänkt industri. Visa flödet råvara → transport/sortering → bearbetning → produktförsäljning. Följ sedan ett separat hypotetiskt företagsresultat, inte Alex individuella andel.
 
 ## Måste framgå oavsett val
 Omsättning är inte resultat. Förädlingsvärde måste täcka energi, arbete, underhåll, transport och kapitalkostnader. Negativ marginal möjlig trots försäljning; industri kan skapa medlemsvärde och förlustexponering. Inget resultat garanterar utdelning.
 
 ## Lågtröskel-interaktion eller experiment
-Förutsäg effekten om övriga hypotetiska kostnader stiger från 450 000 till 550 000 kr utan att omsättningen ändras: resultat +50 000 → −50 000 kr. Låt deltagaren välja 'A fortsatt vinst / B förlust' eller visa direkt.
+Visa genomarbetat exempel: intäkt 1 000 000 kr, råvara 500 000, övriga kostnader 450 000, resultat +50 000. Fråga därefter: om övriga kostnader stiger till 550 000 kr, vilket utfall får företaget?
+
+A – Fortsatt vinst
+B – Förlust
+
+**Återkoppling i nästa tur:** −50 000 kr. Resultat är inte omsättning eller fritt utdelningsbara kontanter. Förklara transport, energi, arbete, underhåll, kapitalkostnader och marknadsrisk.
 
 ## Missförstånd att fånga i återkoppling
 Att försäljningsintäkt minus råvara är vinst; att industriresultat är samma sak som utdelningsbara kontanter.
@@ -34,7 +32,7 @@ Visa resultatets två kostnadsposter och kontrasten mellan +50 000 och −50 000
 ## Genomförandeprincip
 Ge bara en scen eller en fråga åt gången. Förklara i korta turer och koppla alltid tillbaka till fackbegreppen. Ett val ändrar vad som förklaras först, inte modulens mål. Ingen obligatorisk fritext eller stoppad progression. Fiktiva personer, belopp och fall är pedagogiska exempel, inte faktiska villkor. Kontrollera faktiska Södra-regler mot knowledge-filen och behåll status draft.
 
-## Discovery Learning v0.2 – naturligt minnesåterbesök
+## Discovery Learning v0.2.1 – naturligt minnesåterbesök
 Knyt till 03: ett högt pris eller en hög omsättning räcker inte för att avgöra netto eller resultat. Fråga frivilligt vad som måste dras av innan resultatet kan bestämmas.
 
 ## Visuell läravsikt och saklig kontroll
@@ -43,4 +41,4 @@ Förenklat flöde råvara → bearbetning → produktförsäljning. Separat resu
 ## Tillgänglig textfallback
 Redovisa två intäkts-/kostnadsfall rad för rad och framhåll att detta inte visar faktiska Södra-resultat.
 
-**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; A/B/fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.
+**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; neutrala textval och fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.

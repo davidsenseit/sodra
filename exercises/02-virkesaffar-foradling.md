@@ -26,4 +26,4 @@ facit: Marginalen minskar, möjligen till förlust. Det kan minska utrymmet för
 återkoppling: Om eleven bara nämner omsättning, be hen följa sambandet intäkt minus kostnader.
 
 ## Bedömning
-Använd nivåerna 0–3 i pedagogy/ASSESSMENT.md. Kräv en ny tillämpning innan progression. Visa inte facit före försök.
+Använd nivåerna 0–3 i pedagogy/ASSESSMENT.md. Erbjud en ny tillämpning när den är relevant, utan progressionsspärr. Visa inte facit före försök.

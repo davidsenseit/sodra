@@ -7,6 +7,8 @@ source_checked_at: 2026-11-05
 ## Lärandemål
 Beskriva mekanismen bakom insatsemission, beräkna ett hypotetiskt kapitaltillskott och skilja emission från utbetalning.
 
+Förklara ränta på ränta genom ett generiskt exempel och varför den inte är garanterad i föreningen; villkor för framtida berättigat kapital måste vara uppfyllda. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## Förklaring
 Vid insatsemission förs kapital inom föreningens egna kapital över till individuellt emitterat insatskapital. Medlemmen tilldelas därmed kapital på sitt insatskonto, inte en kontant utbetalning. Tilldelningens grund och omfattning följer gällande regler och stämmobeslut.
 

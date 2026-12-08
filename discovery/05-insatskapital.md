@@ -1,32 +1,31 @@
 # Insatskapital – värde är inte kontanter
 status: draft
 module: 05
-learning_objectives: KAP-L01, KAP-L02
+learning_objectives: KAP-L01, KAP-L02, KAP-L03
 knowledge_file: ../knowledge/05-insatskapital.md
 
-## Scen och första utforskningsval
-Alex får uppgift om sitt insatskapital i föreningen. På pappret finns ett värde, men pengarna ligger inte som på ett vanligt sparkonto. Vad vill du utforska?
+Läs [Alex-fallet](ALEX-CASE.md) och dess aktuella rad. Visa inte nästa års uppgifter i förväg.
 
-A – Vad består insatskapital av?
-B – Varför kan det vara bundet?
-
-## Om A väljs
-Skilj på inbetalt insatskapital och emitterat insatskapital. Båda redovisas som kapitalposter knutna till medlemskapet; de uppstår på olika sätt.
-
-## Om B väljs
-Kapitalets nominella belopp är inte samma sak som fria bankmedel. Återbetalning, eventuell handel, tidpunkt, pris och likviditet beror på särskilda villkor och kan innebära risk.
+## Scen och aktivitet
+Alex hade före virkesaffären 60 000 kr inbetalt och 10 000 kr emitterat kapital. I vår hypotetiska affär dras 4 % av bruttoersättningen 70 000 kr av till insatskapital. Visa vad som händer med pengarna. Detta är ett scenarioantagande, inte en aktuell Södra-regel.
 
 ## Måste framgå oavsett val
+Introducera även det nya ekonomiska lärandemålet KAP-L03 enligt knowledge/INVESTMENT-BASICS.md och momentet nedan. Inga ekonomiska förkunskaper krävs.
 Skillnad mellan inbetalt/emitterat kapital, nominellt saldo och fritt disponibla kontanter. Tidskänsliga gränser och handelsregler får endast anges med giltig källa och datum. Förväxla inte möjlig handel med garanterad likviditet.
 
 ## Lågtröskel-interaktion eller experiment
-Hypotetiskt: 60 000 kr inbetalt + 10 000 kr emitterat = 70 000 kr sammanlagt kapital. Fråga 'Kan Alex fritt ta ut 70 000 kr i dag? A ja / B inte utan vidare'. Rätt förklaring B, på grund av särskilda villkor och risk.
+Visa insatsavdraget 2 800 kr, 49 200 kr kontant netto (52 000 − 2 800), 62 800 kr inbetalt och 10 000 kr emitterat. Fråga: hur ska Alex förstå avdraget på 2 800 kr?
+
+A – En egen kapitalinsättning
+B – En avkastning från föreningen
+
+**Återkoppling i nästa tur:** A; det är bundet kapital, inte en vanlig kostnad eller en avkastning. Diskutera obligatorisk insats, frivillig överinsats, återbetalning/handel och osäker realiserbarhet enligt knowledge/05. Introducera direktavkastning: i ett separat exempel ger 500 kr kontant kapitalutdelning på 10 000 kr kapitalbas 5 %. Inga utbetalningar garanteras.
 
 ## Missförstånd att fånga i återkoppling
 Att insatskapital är banksaldo; att alla kapitalformer har samma handels- och återbetalningsregler.
 
 ## Om deltagaren skriver 'fortsätt', 'vet inte' eller inte vill välja
-Visa uppdelningen 60 000 + 10 000 och skillnaden mellan bokfört kapital och banklikviditet.
+Ge kärnförklaringen, visa det genomarbetade ekonomiska exemplet och dess villkor utan att registrera ett val. Täck alla obligatoriska mål och gå vidare.
 
 ## Övergång
 06 – Hur kan emitterat kapital uppstå utan kontant inbetalning?
@@ -34,13 +33,13 @@ Visa uppdelningen 60 000 + 10 000 och skillnaden mellan bokfört kapital och ban
 ## Genomförandeprincip
 Ge bara en scen eller en fråga åt gången. Förklara i korta turer och koppla alltid tillbaka till fackbegreppen. Ett val ändrar vad som förklaras först, inte modulens mål. Ingen obligatorisk fritext eller stoppad progression. Fiktiva personer, belopp och fall är pedagogiska exempel, inte faktiska villkor. Kontrollera faktiska Södra-regler mot knowledge-filen och behåll status draft.
 
-## Discovery Learning v0.2 – naturligt minnesåterbesök
+## Discovery Learning v0.2.1 – naturligt minnesåterbesök
 Återknyt till 02: ekonomiskt kapital och medlemsröst är två skilda rättigheter. Välj gärna en förutsägelse om kapital verkligen är likvida bankmedel.
 
 ## Visuell läravsikt och saklig kontroll
-Två separata konton: inbetalt 60 000 kr + emitterat 10 000 kr → kapital 70 000 kr; bankkontots saldo är inte angivet. Riktiga villkor måste källkontrolleras.
+Visa kontant- och kapitalspår med tydliga belopp: 70 000 brutto − 18 000 kostnad − 2 800 insatsavdrag = 49 200 kontant; +2 800 inbetalt kapital.
 
 ## Tillgänglig textfallback
-Beskriv kapitalposten 70 000 kr och förklara uttryckligen att fritt bankuttag inte följer av detta.
+Visa samma aritmetik och två saldon 62 800 och 10 000. Låt inte deltagaren tro att 72 800 kr är fritt disponibelt.
 
-**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; A/B/fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.
+**Implementering:** Använd grafik endast när en faktiskt exponerad funktion kan återge innehållet korrekt. Inga obligatoriska widgets; neutrala textval och fortsätt gäller fortsatt. Se [minnesstrategin](../pedagogy/MEMORY.md), [visuell strategi](../pedagogy/VISUAL-LEARNING.md) och [begreppskartan](../quality/concept-map.md). Behåll status draft.
