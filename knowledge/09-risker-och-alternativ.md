@@ -7,6 +7,8 @@ prepared_at: 2026-11-05
 ## Lärandemål
 Eleven kan identifiera minst fyra riskkategorier, skilja medlemskap från ett specifikt virkesavtal och utvärdera alternativ utan att förutsätta att Södra alltid är bäst.
 
+Förklara alternativkostnad, inflation och diversifiering samt koncentrationsrisk. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## Riskkarta
 **Marknadsrisk:** Priser på skogsprodukter och insatsvaror kan förändras.
 **Industririsk:** Driftstörningar, stora investeringar, kapacitetsutnyttjande och tekniska förändringar kan påverka resultatet.
