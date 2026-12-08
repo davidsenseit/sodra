@@ -7,6 +7,8 @@ source_checked_at: 2026-11-05
 ## Lärandemål
 Skilja styrelsens förslag från stämmans beslut, kontant utdelning från insatsemission, och resonera om hur resultat, investeringar och risk påverkar fördelningen.
 
+Skilj direktavkastning och totalavkastning, nominellt från ekonomiskt värde, samt kapital- från leveransutdelning. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## Förklaring
 Södra beskriver en långsiktig policy där vinstdelningen ska motsvara omkring hälften av resultatet över tid. Det är inte ett löfte om viss utdelning ett enskilt år. Vinstdelning kan kopplas till virkesleveranser, insatskapital och enligt aktuella regler även olika emissionsformer. Den slutliga fördelningen kräver beslut av föreningsstämman.
 
