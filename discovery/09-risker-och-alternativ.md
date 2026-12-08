@@ -22,6 +22,9 @@ Förklara villkor, osäkra framtida utdelningar och risk för lägre realiserbar
 ## Om C väljs
 Förklara alternativkostnad och diversifiering: skogsfastighet och skogsindustri kan dela riskexponering; spridning kan minska koncentration, inte eliminera all risk.
 
+## Återkopplingsregel för vägval
+Bevara frågorna och alternativen. När deltagaren uttrycker vad hen vill prioritera, investera i eller utforska: bekräfta neutralt, jämför konsekvenser och villkor och behandla alla alternativ likvärdigt. Säg aldrig "Rätt svar", "Bra val", "Helt rätt", "fel" eller använd bockar, poäng eller värderande färger för vägvalet. En högre siffra under givna antaganden är inte ett rätt ekonomiskt val. Endast rena fakta-/beräkningsfrågor har ett sakligt facit; separera blandade frågor. Följ pedagogy/ASSESSMENT.md och ge inga personliga ekonomiska råd.
+
 ## Måste framgå oavsett val
 Introducera även det nya ekonomiska lärandemålet RISK-L04 enligt knowledge/INVESTMENT-BASICS.md och momentet nedan. Inga ekonomiska förkunskaper krävs.
 Minst fyra riskkategorier med konsekvenser; medlemskap är inte identiskt med en viss virkesaffär; högst pris i annonsen är inte självklart bäst; alternativen ska behandlas rättvist med samma avgränsningar.
