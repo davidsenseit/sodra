@@ -7,6 +7,8 @@ prepared_at: 2026-11-05
 ## Lärandemål
 Eleven kan skilja resultat, kassaflöde och utdelningsutrymme; motivera varför kapital kan återinvesteras; och analysera en avvägning mellan utdelning i dag och framtida kapacitet.
 
+Skilj föreningens återinvestering från medlemmens egen återinvestering; en investering ger inte automatiskt en individuell kapitaltilldelning. Se [ekonomiska grunder](INVESTMENT-BASICS.md) och motsvarande discovery-aktivitet.
+
 ## Förklaring
 En industriell verksamhet behöver underhålla anläggningar, ersätta utrustning och ibland investera i ny teknik eller kapacitet. Att föreningen gör vinst innebär inte att samma belopp finns som fria kontanter. Redovisat resultat, operativt kassaflöde, investeringar, skuldbetalningar och disponibel likviditet är olika storheter.
 
