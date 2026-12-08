@@ -1,6 +1,6 @@
 # Visuell lärstrategi
 status: draft
-discovery_learning_version: 0.2.0
+discovery_learning_version: 0.2.1
 
 ## Grundregel
 Lärandemål → pedagogisk aktivitet → enklaste klargörande representation → verktyg faktiskt tillgängligt → textalternativ. Inga dekorativa bildkvoter. Diagram och simuleringar ska vara sakligt korrekta, tillgängliga och tillföra förståelse.
@@ -15,6 +15,8 @@ Lärandemål → pedagogisk aktivitet → enklaste klargörande representation �
 | 08 | Val mellan dagens utdelning och investering | Jämförande tvåalternativsdiagram |
 | 09 | Risker, tidsvärde och alternativ | Jämförelsematris med osäkerhet |
 | 10 | Samlad medlemsnytta och kapitalbindning | Kontantflöde vs kapitalförändring, scenarioanalys |
+
+Bygg successivt upp Alex ekonomiska flöden: virkesleverans mot virkeslikvid, kostnader och insatsavdrag, separata kontant-/kapitalspår, föreningens resultat och beslut. Föreningens återinvestering ger inte automatiskt medlemskapital. Visa ränta-på-ränta som två kurvor (återinvesterad avkastning respektive startkapital plus ackumulerade uttag utan vidare avkastning); visa tabell vid textfallback. I 09–10 visa samma tidshorisont, skillnad i köpkraft och osäkert realiserbart terminalvärde. Ändra en variabel åt gången. Visa aldrig facitgivande grafik före en ställd förutsägelse.
 
 ## Kvalitetskrav
 - Följ respektive `knowledge/`-fil: källor, villkor, fackbegrepp och faktastatus måste stämma.
