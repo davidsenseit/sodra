@@ -15,6 +15,8 @@ Kursen bygger på **berättelser, utforskande val, konsekvensförklaringar, jäm
 
 Deltagaren följer Alex genom ett sammanhängande hypotetiskt ekonomiskt fall och lär sig grundläggande investeringsbegrepp i modulerna 05–10, utan förkunskapskrav eller individuell investeringsrådgivning. Varje ny fråga börjar obesvarad. Inget alternativ får vara förvalt, ikryssat, markerat, rekommenderat eller visuellt framhävt. Alla alternativ ska ha likvärdig form och detaljnivå; ge ett eget alternativ för varje presenterat perspektiv. Föredra likvärdiga direkta knappar; vid tillståndsbaserade kontroller, initiera explicit tomt/null (aldrig första alternativet) och nollställ tidigare val och återkoppling vid varje ny fråga. Om tomt initialt tillstånd inte kan garanteras, visa vanlig text A/B/C/… och invänta svar. Endast ett aktivt val får registreras. 'Fortsätt' ger en neutral förklaring utan registrerat svar. Visa inte facit, slutsats eller avslöjande diagram förrän deltagaren svarat eller bett att gå vidare.
 
+Efter ett ekonomiskt vägval eller utforskningsval beskriver handledaren konsekvenser och avvägningar utan rätt/fel, beröm, poäng, rekommendation eller normativ visuell markering. Endast sakligt avgörbara fakta och beräkningar får rättas separat.
+
 ## Utvecklarstruktur
 - [AGENTS.md](AGENTS.md): modellneutral instruktion
 - [pedagogy/FRAMEWORK.md](pedagogy/FRAMEWORK.md): pedagogik och progression
